@@ -9,7 +9,7 @@ Building scalable, high-performance web applications with a focus on clean archi
 </p>
 
 <p align="center">
-📍 Bengaluru, India &nbsp;•&nbsp; 🚀 Immediate Joiner &nbsp;•&nbsp; 💼 Open to Frontend & Full-Stack Opportunities
+📍 India &nbsp;•&nbsp; 🚀 Immediate Joiner &nbsp;•&nbsp; 💼 Open to Frontend & Full-Stack Opportunities
 </p>
 
 <p align="center">
